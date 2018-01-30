@@ -12,3 +12,15 @@ Shuffles the playlist.
 Toggles on/off accepting new song requests.
 ### !playlist import [YouTube playlist URL]
 Downloads the given YouTube playlist into the "playlists" folder and switches to that once the download has completed.
+## !play
+Plays the playlist.
+## !pause
+Pauses the playlist.
+## !skip
+Skips to the next track.
+## !volume [0-100]
+Sets the playlist volume to the given number.
+## !currentsong / !song
+Returns the song currently playing.
+## !songrequest / !songreq / !sr [YouTube URL / Search Query]
+Adds a song to the request queue, if enabled.
