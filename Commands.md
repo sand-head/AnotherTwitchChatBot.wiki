@@ -2,5 +2,13 @@ AnotherTwitchChatBot comes preloaded with several commands out of the box, but a
 
 ***
 
-## Playlist Commands
-# !playlist [load/shuffle/togglereq/import]
+# Playlist Commands
+## !playlist [load/shuffle/togglereq/import]
+### !playlist load [path to directory]
+Sets the current playlist contents to the music files located in the required path.
+### !playlist shuffle
+Shuffles the playlist.
+### !playlist togglereq
+Toggles on/off accepting new song requests.
+### !playlist import [YouTube playlist URL]
+Downloads the given YouTube playlist into the "playlists" folder and switches to that once the download has completed.
