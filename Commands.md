@@ -24,3 +24,16 @@ Sets the playlist volume to the given number.
 Returns the song currently playing.
 ## !songrequest / !songreq / !sr [YouTube URL / Search Query]
 Adds a song to the request queue, if enabled.
+# Twitch Commands
+## !game
+Returns the current game.
+# Miscellaneous Commands
+## !8ball
+Shakes a magic 8-ball and returns the result.
+## !giveaway [start/end]
+### !giveaway
+Joins the current giveaway, if applicable.
+### !giveaway start
+Starts a new giveaway.
+### !giveaway end
+Ends the running giveaway.
