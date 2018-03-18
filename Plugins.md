@@ -1,0 +1,7 @@
+ok so plugins.
+
+in order to make your own plugin (as of version 1.0.0 which hasn't been released yet as of writing lmao) you gotta start a brand-spankin' new C# project in your IDE of choice. the very next thing you do (after deciding a name jeez) is to add a reference to the ATCB class library that coincides with the release version of the bot you're using. (for example, if you have bot version 1.0.0, you gotta go to the Releases section and download the attached library, otherwise things will break/not work.)
+
+ok now that you've got a reference going, you can start adding new commands. to add a new command, you gotta create a new class that derives from the Command class (which means the beginning of your class should be like `public class YourNewCommand : Command`). after that you gotta implement the two abstract classes that make this whole shebang occur: Synonyms() and Run(). self explanitory: Synonyms() should return all the different names you want your command to be called by, minus the exclamation point. make the very first one the one you want to show up in !commands. Run() should contain all the logic that happens when someone types your command. whabam. compile that sucker as a .dll and stick him in the "plugins" folder in your ATCB install location. run ATCB, and it should load one more plugin than before.
+
+congrats! this is the end
